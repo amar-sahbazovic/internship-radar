@@ -1,8 +1,8 @@
-# Source health — Dec 05, 2026 02:14 PM ET
+# Source health — Dec 06, 2026 02:16 PM ET
 
 87 of 201 company boards returned postings this run.
 
-- **Simplify (Pitt CSC) list**: 5079 postings
+- **Simplify (Pitt CSC) list**: 5136 postings
 - **Adzuna**: 0 postings
 
 Companies with **0 postings and an error** need a look: open their careers page, copy the job-board
@@ -101,11 +101,11 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Grand Design RV | [page](https://www.granddesignrv.com/company/careers) | 0 |  |
 | northern_indiana | Heart City Health | [page](https://healthlincchc.org/join-the-team/employment/) | 0 |  |
 | northern_indiana | Holladay Properties | [paylocity](https://www.holladayproperties.com/about-us/careers/) | 8 |  |
-| northern_indiana | Honeywell Aerospace | [oracle](honeywell.com) | 403 |  |
+| northern_indiana | Honeywell Aerospace | [oracle](honeywell.com) | 405 |  |
 | northern_indiana | Hoosier Tire | [page](https://www.hoosiertire.com/careers) | 0 |  |
 | northern_indiana | Horizon Bank | [page](https://www.horizonbank.com/about/careers) | 0 |  |
 | northern_indiana | Howmet Aerospace LaPorte | none | 0 | no careers page found |
-| northern_indiana | Indiana Michigan Power (AEP) | [workday](https://www.aep.com/careers/) | 18 |  |
+| northern_indiana | Indiana Michigan Power (AEP) | [workday](https://www.aep.com/careers/) | 17 |  |
 | northern_indiana | Indiana Tech | [page](https://www.indianatech.edu/) | 0 |  |
 | northern_indiana | Inovateus Solar | none | 0 | no careers page found |
 | northern_indiana | Interra Credit Union | [ukg](https://www.interracu.com/careers) | 14 |  |
@@ -119,9 +119,9 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Lake City Bank | [adp](lakecitybank.com) | 10 |  |
 | northern_indiana | LaSalle Bristol | none | 0 | ConnectionError: HTTPSConnectionPool(host='lasallebristol.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionErro |
 | northern_indiana | LEER Group | none | 0 | no careers page found |
-| northern_indiana | Lincoln Financial | [sf_rmk](lincolnfinancial.com) | 70 |  |
+| northern_indiana | Lincoln Financial | [sf_rmk](lincolnfinancial.com) | 71 |  |
 | northern_indiana | Lippert | [jibe](lippert.com) | 4 |  |
-| northern_indiana | Lutheran Health Network | [oracle](https://jobs.chs.net/hospitals/bluffton-regional-medical-center) | 138 |  |
+| northern_indiana | Lutheran Health Network | [oracle](https://jobs.chs.net/hospitals/bluffton-regional-medical-center) | 139 |  |
 | northern_indiana | Maple Leaf Farms | [ukg](https://www.mapleleaffarms.com/pages/careers) | 20 |  |
 | northern_indiana | Martin's Super Markets | none | 0 | ConnectionError: HTTPSConnectionPool(host='www.martinsupermarkets.com', port=443): Max retries exceeded with url: / (Caused by NameResolu |
 | northern_indiana | Matrix Integration | [page](https://www.matrixintegration.com/careers/) | 0 |  |
