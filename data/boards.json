@@ -2,7 +2,7 @@
  "3Rivers Federal Credit Union": {
   "ats": "page",
   "careers_url": "https://3riversfcu.org/about/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://3riversfcu.org/about/careers",
   "v": 2,
   "vendor": "own-site"
@@ -11,18 +11,18 @@
   "ats": "ukg",
   "board": "https://recruiting.ultipro.com/AMG1002AMGC/JobBoard/f40ecd9c-1926-422b-82bf-5d5df3c0ad54",
   "careers_url": "https://www.amgeneral.com/careers/find-jobs/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "AbbVie": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.abbvie.com/",
   "v": 2
  },
  "Abbott": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "no careers page found",
   "v": 2
  },
@@ -39,13 +39,13 @@
   "ats": "phenom",
   "base": "https://careers.acrisure.com/us/en",
   "careers_url": "https://careers.acrisure.com/us/en",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Advia Credit Union": {
   "ats": "page",
   "careers_url": "https://www.adviacu.org/about/company-profile/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.adviacu.org/about/company-profile/careers",
   "v": 2,
   "vendor": "own-site"
@@ -61,14 +61,14 @@
  },
  "Amway": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.amway.com/",
   "v": 2
  },
  "Andrews University": {
   "ats": "page",
   "careers_url": "https://www.andrews.edu/services/hr/job_seekers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.andrews.edu/services/hr/job_seekers/",
   "v": 2,
   "vendor": "own-site"
@@ -76,21 +76,21 @@
  "Aon": {
   "ats": "page",
   "careers_url": "https://jobs.aon.com/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://jobs.aon.com/",
   "v": 2,
   "vendor": "own-site"
  },
  "Armstrong International": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.armstronginternational.com/",
   "v": 2
  },
  "Arthur J. Gallagher": {
   "ats": "page",
   "careers_url": "https://jobs.ajg.com/ajg-home",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://jobs.ajg.com/ajg-home",
   "v": 2,
   "vendor": "own-site"
@@ -98,7 +98,7 @@
  "Ash Brokerage": {
   "ats": "workday",
   "careers_url": "https://www.ashbrokerage.com/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "integritymarketing.wd1.myworkdayjobs.com",
   "site": "ashbrokerage",
   "tenant": "integritymarketing",
@@ -107,19 +107,19 @@
  "Atomic Object": {
   "ats": "greenhouse",
   "careers_url": "https://atomicobject.com/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "slug": "atomicobject",
   "v": 2
  },
  "BAE Systems Fort Wayne": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "no careers page found",
   "v": 2
  },
  "BMO": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.bmo.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError(\"HTTPSCo",
   "v": 2
  },
@@ -153,7 +153,7 @@
  "Beacon Health System": {
   "ats": "page",
   "careers_url": "https://careers.beaconhealthsystem.org/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://careers.beaconhealthsystem.org/",
   "v": 2,
   "vendor": "own-site"
@@ -161,7 +161,7 @@
  "Bethel University": {
   "ats": "page",
   "careers_url": "https://betheluniversity.edu/academics/career-development/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://betheluniversity.edu/academics/career-development/",
   "v": 2,
   "vendor": "own-site"
@@ -175,18 +175,18 @@
   "ats": "ukg",
   "board": "https://recruiting.ultipro.com/BRO1008BMIC/JobBoard/67f5ad86-545d-42ef-bb07-cb84ada298ea",
   "careers_url": "https://www.brotherhoodmutual.com/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "CDW": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.cdw.com/content/cdw/en/articles/ai/ai-retail-impact-opportunity",
   "v": 2
  },
  "CME Group": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.cmegroup.com/",
   "v": 2
  },
@@ -194,13 +194,13 @@
   "ats": "phenom",
   "base": "https://careers.cboe.com/us/en",
   "careers_url": "https://careers.cboe.com/us/en",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Centier Bank": {
   "ats": "workday",
   "careers_url": "https://www.centier.com/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "centier.wd501.myworkdayjobs.com",
   "site": "centierbankcareers",
   "tenant": "centier",
@@ -209,7 +209,7 @@
  "City of South Bend": {
   "ats": "page",
   "careers_url": "https://southbendin.gov/employment/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://southbendin.gov/employment/",
   "v": 2,
   "vendor": "own-site"
@@ -217,7 +217,7 @@
  "Cleveland-Cliffs": {
   "ats": "page",
   "careers_url": "https://careers.clevelandcliffs.com/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://careers.clevelandcliffs.com/",
   "v": 2,
   "vendor": "own-site"
@@ -225,7 +225,7 @@
  "Community Healthcare System": {
   "ats": "page",
   "careers_url": "https://www.powershealth.org/about-us/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.powershealth.org/about-us/careers",
   "v": 2,
   "vendor": "own-site"
@@ -233,7 +233,7 @@
  "Consumers Energy": {
   "ats": "sf_rmk",
   "careers_url": "https://careers.consumersenergy.com/search/?q=&locationsearch=&utm_source=careersite&utm_campaign=applynowbutton",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "origin": "https://careers.consumersenergy.com",
   "v": 2
  },
@@ -241,36 +241,36 @@
   "ats": "phenom",
   "base": "https://careers.corewellhealth.org/us/en",
   "careers_url": "https://careers.corewellhealth.org/us/en",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Coyote Logistics": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 404 Client Error: Unknown site for url: https://coyote.com/",
   "v": 2
  },
  "Crane Composites": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.cranecomposites.com/",
   "v": 2
  },
  "Crate & Barrel": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.crateandbarrel.com/",
   "v": 2
  },
  "Cressy & Everett": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://www.cressyeverett.com/shared/human/pow.php?return=https%3A%2F%2Fwww.cressye",
   "v": 2
  },
  "Crossroads Bank": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.crossroadsbank.com/",
   "v": 2
  },
@@ -291,14 +291,14 @@
   "ats": "successfactors",
   "careers_url": "https://jobs.dana.com/",
   "company_id": "DanaLimitedP",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "career4.successfactors.com",
   "v": 2
  },
  "DePuy Synthes (J&J)": {
   "ats": "workday",
   "careers_url": "https://www.careers.jnj.com/en/jobs/?search=intern&location=Warsaw",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "jj.wd5.myworkdayjobs.com",
   "site": "JJ",
   "tenant": "jj",
@@ -306,22 +306,22 @@
  },
  "Deloitte": {
   "ats": "page",
-  "careers_url": "https://www.deloitte.com/us/en/careers/student-careers.html?icid=top_student-careers",
-  "detected": "2026-11-21",
-  "url": "https://www.deloitte.com/us/en/careers/student-careers.html?icid=top_student-careers",
+  "careers_url": "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions.html",
+  "detected": "2026-12-12",
+  "url": "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions.html",
   "v": 2,
   "vendor": "own-site"
  },
  "Denso Battle Creek": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.denso.com/us-ca/en/careers/locations/",
   "v": 2
  },
  "Dexter Group": {
   "ats": "page",
   "careers_url": "https://www.dextergroup.com/careers/?category=&positionType=&location=&zipcode=&radius=20&keyword=cdl",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.dextergroup.com/careers/?category=&positionType=&location=&zipcode=&radius=20&keyword=cdl",
   "v": 2,
   "vendor": "own-site"
@@ -329,7 +329,7 @@
  "Discover Financial": {
   "ats": "workday",
   "careers_url": "https://www.capitalonecareers.com/discover?utm_source=WWW_Footer&utm_medium=Footer_DFS_Landing_Page&utm_campaign=Footer_DFS_Landing_Page%20",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "capitalone.wd12.myworkdayjobs.com",
   "site": "Capital_One",
   "tenant": "capitalone",
@@ -338,23 +338,22 @@
  "Do it Best": {
   "ats": "page",
   "careers_url": "https://www.doitbestcareers.com/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.doitbestcareers.com/",
   "v": 2,
   "vendor": "own-site"
  },
  "Domino's (Ann Arbor)": {
-  "ats": "page",
-  "careers_url": "https://jobs.dominos.com/us/",
-  "detected": "2026-11-21",
-  "url": "https://jobs.dominos.com/us/",
-  "v": 2,
-  "vendor": "own-site"
+  "ats": "smartrecruiters",
+  "careers_url": "https://jobs.dominos.com/us/jobs/stores/",
+  "detected": "2026-12-12",
+  "slug": "Dominos",
+  "v": 2
  },
  "Duncan Aviation": {
   "ats": "page",
   "careers_url": "https://duncanaviation.aero/Careers/students-internships",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://duncanaviation.aero/Careers/students-internships",
   "v": 2,
   "vendor": "own-site"
@@ -362,13 +361,13 @@
  "EY": {
   "ats": "sf_rmk",
   "careers_url": "https://careers.ey.com/ey/search/?createNewAlert=false&q=&locationsearch&local=en_US",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "origin": "https://careers.ey.com",
   "v": 2
  },
  "Eaton Galesburg": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.eaton.com/",
   "v": 2
  },
@@ -383,20 +382,20 @@
  },
  "Elkhart Brass": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 520 Server Error: <none> for url: https://www.elkhartbrass.com/",
   "v": 2
  },
  "Elkhart County Government": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.elkhartcountyindiana.com/",
   "v": 2
  },
  "Everence Financial": {
   "ats": "page",
   "careers_url": "https://www.everence.com/about/careers/internships",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.everence.com/about/careers/internships",
   "v": 2,
   "vendor": "own-site"
@@ -409,20 +408,20 @@
  "Exelon / ComEd": {
   "ats": "jibe",
   "careers_url": "https://jobs.exeloncorp.com/careers-home/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "origin": "https://jobs.exeloncorp.com",
   "v": 2
  },
  "Family Express": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "no careers page found",
   "v": 2
  },
  "Federal Reserve Bank of Chicago": {
   "ats": "workday",
   "careers_url": "https://www.chicagofed.org/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "rb.wd5.myworkdayjobs.com",
   "site": "FRS",
   "tenant": "rb",
@@ -430,7 +429,7 @@
  },
  "First Federal Savings Bank (Huntington)": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.firstfedhuntington.com', port=443): Max retries exceeded with url: / (Caused by ConnectTim",
   "v": 2
  },
@@ -442,7 +441,7 @@
  "Fort Wayne Metals": {
   "ats": "page",
   "careers_url": "https://fwmetals.com/who-we-are/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://fwmetals.com/who-we-are/careers",
   "v": 2,
   "vendor": "own-site"
@@ -450,7 +449,7 @@
  "Forvis Mazars": {
   "ats": "page",
   "careers_url": "https://www.forvismazars.us/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.forvismazars.us/careers",
   "v": 2,
   "vendor": "own-site"
@@ -459,12 +458,12 @@
   "ats": "phenom",
   "base": "https://jobs.franciscanhealth.org/us/en",
   "careers_url": "https://jobs.franciscanhealth.org/us/en",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Gentex": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "no careers page found",
   "v": 2
  },
@@ -480,7 +479,7 @@
  "Goshen College": {
   "ats": "page",
   "careers_url": "https://www.goshen.edu/undergraduate-programs/global-education/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.goshen.edu/undergraduate-programs/global-education/",
   "v": 2,
   "vendor": "own-site"
@@ -488,7 +487,7 @@
  "Goshen Health": {
   "ats": "page",
   "careers_url": "https://goshenhealth.com/about/careers/provider-opportunities",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://goshenhealth.com/about/careers/provider-opportunities",
   "v": 2,
   "vendor": "own-site"
@@ -496,21 +495,21 @@
  "Grace College": {
   "ats": "page",
   "careers_url": "https://www.grace.edu/academics/center-for-career-connections/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.grace.edu/academics/center-for-career-connections/",
   "v": 2,
   "vendor": "own-site"
  },
  "Grainger": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "no careers page found",
   "v": 2
  },
  "Grand Design RV": {
   "ats": "page",
   "careers_url": "https://www.granddesignrv.com/company/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.granddesignrv.com/company/careers",
   "v": 2,
   "vendor": "own-site"
@@ -518,7 +517,7 @@
  "Grant Thornton": {
   "ats": "oracle",
   "careers_url": "https://grantthornton.com/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "ehzq.fa.us2.oraclecloud.com",
   "site": "CX_1",
   "v": 2
@@ -526,7 +525,7 @@
  "Graphic Packaging": {
   "ats": "page",
   "careers_url": "https://www.graphicpkg.com/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.graphicpkg.com/careers/",
   "v": 2,
   "vendor": "own-site"
@@ -535,25 +534,25 @@
   "ats": "adp",
   "careers_url": "https://greenleaftrust.com/home/careers/",
   "cid": "454c7d2d-b7a3-4771-8631-c441b6d82034",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Groupon": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.groupon.com/",
   "v": 2
  },
  "Grubhub": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "no careers page found",
   "v": 2
  },
  "Guaranteed Rate (Rate)": {
   "ats": "workday",
   "careers_url": "https://rate.wd108.myworkdayjobs.com/Guaranteed_Rate_Inc_External",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "rate.wd108.myworkdayjobs.com",
   "site": "Guaranteed_Rate_Inc_External",
   "tenant": "rate",
@@ -562,7 +561,7 @@
  "Heart City Health": {
   "ats": "page",
   "careers_url": "https://healthlincchc.org/join-the-team/employment/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=6C1073B85A68AEDF43A712AFD9C64019&fromClientSide=true",
   "v": 2,
   "vendor": "paycom"
@@ -570,7 +569,7 @@
  "Holladay Properties": {
   "ats": "paylocity",
   "careers_url": "https://www.holladayproperties.com/about-us/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "guid": "1e76cd67-22c4-4bae-8dd8-c0ab52c51098",
   "v": 2
  },
@@ -584,7 +583,7 @@
  "Honor Credit Union": {
   "ats": "page",
   "careers_url": "https://www.honorcu.com/career-opportunities/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.honorcu.com/career-opportunities/",
   "v": 2,
   "vendor": "own-site"
@@ -592,7 +591,7 @@
  "Hoosier Tire": {
   "ats": "page",
   "careers_url": "https://www.hoosiertire.com/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.hoosiertire.com/careers",
   "v": 2,
   "vendor": "own-site"
@@ -600,14 +599,14 @@
  "Horizon Bank": {
   "ats": "page",
   "careers_url": "https://www.horizonbank.com/about/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.horizonbank.com/about/careers",
   "v": 2,
   "vendor": "own-site"
  },
  "Howmet Aerospace LaPorte": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "no careers page found",
   "v": 2
  },
@@ -615,19 +614,19 @@
   "ats": "phenom",
   "base": "https://careers.hubinternational.com/us/en",
   "careers_url": "https://careers.hubinternational.com/us/en",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Hyatt": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.hyatt.com/",
   "v": 2
  },
  "Indiana Michigan Power (AEP)": {
   "ats": "workday",
   "careers_url": "https://www.aep.com/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "aep.wd1.myworkdayjobs.com",
   "site": "AEPCareerSite",
   "tenant": "aep",
@@ -636,14 +635,14 @@
  "Indiana Tech": {
   "ats": "page",
   "careers_url": "https://www.indianatech.edu/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=9B7DD7DDF4B46DE388E0D590C86BBE1D",
   "v": 2,
   "vendor": "paycom"
  },
  "Inovateus Solar": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "no careers page found",
   "v": 2
  },
@@ -651,13 +650,13 @@
   "ats": "ukg",
   "board": "https://recruiting2.ultipro.com/INT1063INTCU/JobBoard/5786d0b7-c595-469a-b8c2-56d92566cc7b",
   "careers_url": "https://www.interracu.com/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Ivy Tech Community College": {
   "ats": "page",
   "careers_url": "https://www.ivytech.edu/programs/signature-opportunities-for-students/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.ivytech.edu/programs/signature-opportunities-for-students/",
   "v": 2,
   "vendor": "own-site"
@@ -666,13 +665,13 @@
   "ats": "adp",
   "careers_url": "https://www.jaycofamily.com/careers/",
   "cid": "c450ad95-dd65-44d1-b1b8-6feea9ef57a5",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "KPMG": {
   "ats": "page",
   "careers_url": "https://kpmg.com/xx/en/careers/job-search.html",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://kpmg.com/xx/en/careers/job-search.html",
   "v": 2,
   "vendor": "own-site"
@@ -681,25 +680,25 @@
   "ats": "ukg",
   "board": "https://recruiting2.ultipro.com/KAL1000KALSE/JobBoard/c29db148-d291-4711-9c3b-349c1f8e40fc",
   "careers_url": "https://www.kalsec.com/about-kalsec/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Kellanova": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 405 Client Error: Method Not Allowed for url: https://www.kellanova.com/",
   "v": 2
  },
  "Kem Krest": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "no careers page found",
   "v": 2
  },
  "Kemper": {
   "ats": "workday",
   "careers_url": "https://careers.kemper.com/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "kemper.wd5.myworkdayjobs.com",
   "site": "Kemper_Careers",
   "tenant": "kemper",
@@ -708,35 +707,35 @@
  "Keystone RV": {
   "ats": "page",
   "careers_url": "https://www.keystonerv.com/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://keystonerv.applicantstack.com/x/openings",
   "v": 2,
   "vendor": "applicantstack"
  },
  "Kosciusko Community Hospital (Lutheran)": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.kch.com', port=443): Max retries exceeded with url: / (Caused by ProtocolError('Connection",
   "v": 2
  },
  "Kraft Heinz": {
   "ats": "page",
   "careers_url": "https://careers.kraftheinzcompany.com",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://careers.kraftheinzcompany.com",
   "v": 2,
   "vendor": "own-site"
  },
  "Kruggel Lawton CPAs": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "SSLError: HTTPSConnectionPool(host='www.kruggellawton.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCer",
   "v": 2
  },
  "L3Harris Fort Wayne": {
   "ats": "page",
   "careers_url": "https://careers.l3harris.com/en",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://careers.l3harris.com/en",
   "v": 2,
   "vendor": "own-site"
@@ -745,18 +744,18 @@
   "ats": "adp",
   "careers_url": "https://www.leco.com/careers/",
   "cid": "263cbf9c-eec3-4f43-a005-51e8815d8a23",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "LEER Group": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "no careers page found",
   "v": 2
  },
  "LaSalle Bristol": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "ConnectionError: HTTPSConnectionPool(host='lasallebristol.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionErro",
   "v": 2
  },
@@ -777,7 +776,7 @@
  "Lutheran Health Network": {
   "ats": "oracle",
   "careers_url": "https://jobs.chs.net/hospitals/bluffton-regional-medical-center",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com",
   "site": "CX_1",
   "v": 2
@@ -785,7 +784,7 @@
  "MIE (Medical Informatics Engineering)": {
   "ats": "greenhouse",
   "careers_url": "https://mieweb.org/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "slug": "medicalinformaticsengineering",
   "v": 2
  },
@@ -793,44 +792,44 @@
   "ats": "ukg",
   "board": "https://recruiting.ultipro.com/MAP1005MALE/JobBoard/b075ab68-3cc0-4535-b8e3-3eee02871e27",
   "careers_url": "https://www.mapleleaffarms.com/pages/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Martin's Super Markets": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.martinsupermarkets.com', port=443): Max retries exceeded with url: / (Caused by NameResolu",
   "v": 2
  },
  "Matrix Integration": {
   "ats": "page",
   "careers_url": "https://www.matrixintegration.com/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.matrixintegration.com/careers/",
   "v": 2,
   "vendor": "own-site"
  },
  "McDonald's": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mcdonalds.com/",
   "v": 2
  },
  "Medline": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.medline.com/",
   "v": 2
  },
  "Meijer": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.meijer.com/",
   "v": 2
  },
  "Methodist Hospitals": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.methodisthospitals.org/",
   "v": 2
  },
@@ -849,7 +848,7 @@
  "Morningstar": {
   "ats": "page",
   "careers_url": "https://www.morningstar.com/company/media-kit",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.morningstar.com/company/media-kit",
   "v": 2,
   "vendor": "own-site"
@@ -857,7 +856,7 @@
  "Mutually Human": {
   "ats": "page",
   "careers_url": "https://www.mutuallyhuman.com/humans/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.mutuallyhuman.com/humans/careers/",
   "v": 2,
   "vendor": "own-site"
@@ -865,7 +864,7 @@
  "NIBCO": {
   "ats": "page",
   "careers_url": "https://www.nibco.com/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.nibco.com/careers/",
   "v": 2,
   "vendor": "own-site"
@@ -881,14 +880,14 @@
  },
  "Northern Indiana Commuter Transportation District": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.nictd.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HT",
   "v": 2
  },
  "Northern Trust": {
   "ats": "workday",
   "careers_url": "https://www.northerntrust.com/united-states/about-us/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "ntrs.wd1.myworkdayjobs.com",
   "site": "northerntrust",
   "tenant": "ntrs",
@@ -896,20 +895,20 @@
  },
  "Notre Dame FCU": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ndfcu.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HT",
   "v": 2
  },
  "OST (Open Systems Technologies)": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "SSLError: HTTPSConnectionPool(host='www.ostusa.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerifi",
   "v": 2
  },
  "Old Republic": {
   "ats": "page",
   "careers_url": "https://oldrepublic.com/about/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://oldrepublic.com/about/careers",
   "v": 2,
   "vendor": "own-site"
@@ -917,7 +916,7 @@
  "Orchid Orthopedic Solutions": {
   "ats": "workday",
   "careers_url": "https://www.orchid-ortho.com/Contact/Careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "orchidortho.wd5.myworkdayjobs.com",
   "site": "Careers",
   "tenant": "orchidortho",
@@ -927,25 +926,25 @@
   "ats": "adp",
   "careers_url": "https://www.orthopediatrics.com/about-us/careers/?lang=de",
   "cid": "8b3c8143-b9d5-4e17-be61-5b7028a52841",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Paragon Medical": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.paragonmedical.com/",
   "v": 2
  },
  "Parker Hannifin Kalamazoo": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.parker.com/",
   "v": 2
  },
  "Parkview Health": {
   "ats": "oracle",
   "careers_url": "https://www.parkview.com/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "parkview-ibyyjb.fa.ocs.oraclecloud.com",
   "site": "CX_1",
   "v": 2
@@ -958,7 +957,7 @@
  "Paylocity": {
   "ats": "page",
   "careers_url": "https://www.paylocity.com/company/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.paylocity.com/company/careers/",
   "v": 2,
   "vendor": "own-site"
@@ -966,7 +965,7 @@
  "Peoples Bank (Munster)": {
   "ats": "page",
   "careers_url": "https://www.ibankpeoples.com/early-career",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.ibankpeoples.com/early-career",
   "v": 2,
   "vendor": "own-site"
@@ -975,26 +974,26 @@
   "ats": "successfactors",
   "careers_url": "https://careers.perrigo.com/",
   "company_id": "Perrigo",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "career4.successfactors.com",
   "v": 2
  },
  "Petroleum Traders": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.petroleumtraders.com', port=443): Max retries exceeded with url: / (Caused by ProtocolErro",
   "v": 2
  },
  "Pilgrim's Pride Plymouth": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://jobs.pilgrims.com/",
   "v": 2
  },
  "Plante Moran": {
   "ats": "workday",
   "careers_url": "https://careers.plantemoran.com/jobs?keyword=intern",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "plantemoran.wd1.myworkdayjobs.com",
   "site": "pmexternalcareers",
   "tenant": "plantemoran",
@@ -1003,14 +1002,14 @@
  "Polywood": {
   "ats": "paylocity",
   "careers_url": "https://www.polywood.com/pages/production-opportunities",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "guid": "b193b7fc-f4f7-424e-ae62-b102b04750da",
   "v": 2
  },
  "Post Consumer Brands": {
   "ats": "icims",
   "careers_url": "https://jobs.postholdings.com/postconsumerbrands-home",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "postconsumerbrandscasljobs-postholdings.icims.com",
   "v": 2
  },
@@ -1018,7 +1017,7 @@
   "ats": "phenom",
   "base": "https://www.qualtrics.com/careers/us/en",
   "careers_url": "https://www.qualtrics.com/careers/us/en?utm_source=PGF&utm_medium=website&utm_content=pressganey_careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Protiviti": {
@@ -1033,19 +1032,19 @@
  "Purdue Fort Wayne": {
   "ats": "sf_rmk",
   "careers_url": "https://careers.purdue.edu/FW",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "origin": "https://careers.purdue.edu",
   "v": 2
  },
  "PwC": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.pwc.com/",
   "v": 2
  },
  "Pyromation": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.pyromation.com/",
   "v": 2
  },
@@ -1060,14 +1059,14 @@
  },
  "RTX Raytheon Fort Wayne": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.rtx.com/",
   "v": 2
  },
  "Rehmann": {
   "ats": "workday",
   "careers_url": "https://www.rehmann.com/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "rehmann.wd108.myworkdayjobs.com",
   "site": "Rehmann_External_Career_Site",
   "tenant": "rehmann",
@@ -1084,16 +1083,16 @@
  },
  "Rieth-Riley Construction": {
   "ats": "page",
-  "careers_url": "https://www.rieth-riley.com/careers/",
-  "detected": "2026-11-21",
-  "url": "https://www.rieth-riley.com/careers/",
+  "careers_url": "https://rieth-riley.com/careers/",
+  "detected": "2026-12-12",
+  "url": "https://rieth-riley.com/careers/",
   "v": 2,
   "vendor": "own-site"
  },
  "Ruoff Mortgage": {
   "ats": "paylocity",
   "careers_url": "https://ruoff.com/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "guid": "ba8ceb90-569a-4b7e-a242-7bda28b420ea",
   "v": 2
  },
@@ -1101,13 +1100,13 @@
   "ats": "ukg",
   "board": "https://recruiting.ultipro.com/STA1021/JobBoard/845b0d6e-7758-f565-5bd8-1a8520274a43",
   "careers_url": "https://www.starfinancial.com/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Saint Joseph Health System": {
   "ats": "workday",
   "careers_url": "https://jobs.trinity-health.org/sjhs/c/nursing-jobs",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "trinityhealth.wd1.myworkdayjobs.com",
   "site": "Jobs",
   "tenant": "trinityhealth",
@@ -1116,7 +1115,7 @@
  "Shyft Group": {
   "ats": "page",
   "careers_url": "https://theshyftgroup.com/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://theshyftgroup.com/careers/",
   "v": 2,
   "vendor": "own-site"
@@ -1124,21 +1123,21 @@
  "Sinclair Broadcast (WSBT)": {
   "ats": "oracle",
   "careers_url": "https://wsbt.com/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "edyy.fa.us2.oraclecloud.com",
   "site": "CX_2002",
   "v": 2
  },
  "South Bend Community School Corp": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.sbcsc.k12.in.us', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr",
   "v": 2
  },
  "Southwestern Michigan College": {
   "ats": "page",
   "careers_url": "https://swmich.edu/academics/university-partnerships-and-transfer-opportunities/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://swmich.edu/academics/university-partnerships-and-transfer-opportunities/",
   "v": 2,
   "vendor": "own-site"
@@ -1146,7 +1145,7 @@
  "SpartanNash": {
   "ats": "page",
   "careers_url": "https://careers.cswg.com/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://careers.cswg.com/",
   "v": 2,
   "vendor": "own-site"
@@ -1154,41 +1153,41 @@
  "Sprout Social": {
   "ats": "page",
   "careers_url": "https://sproutsocial.com/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://sproutsocial.com/careers/",
   "v": 2,
   "vendor": "own-site"
  },
  "St. Joseph County Government": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sjcindiana.gov/",
   "v": 2
  },
  "Steel Dynamics": {
   "ats": "icims",
   "careers_url": "https://www.steeldynamics.com/careersnew/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "careers-steeldynamics.icims.com",
   "v": 2
  },
  "Steel Warehouse": {
   "ats": "paylocity",
   "careers_url": "https://www.steelwarehouse.com/about/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "guid": "a2748377-756e-45ce-91dd-df69cc645069",
   "v": 2
  },
  "Steelcase": {
   "ats": "smartrecruiters",
   "careers_url": "https://www.steelcase.com/about/steelcase/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "slug": "SteelcaseInc",
   "v": 2
  },
  "Supreme Corporation": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.supremecorp.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr",
   "v": 2
  },
@@ -1196,20 +1195,20 @@
   "ats": "adp",
   "careers_url": "https://tft.com/company/careers/",
   "cid": "7339b347-63bb-4220-baf6-4c82e9c51d06",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Tecomet": {
   "ats": "page",
   "careers_url": "https://tecomet.com/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://tecomet.com/careers/",
   "v": 2,
   "vendor": "own-site"
  },
  "Tempus AI": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.tempus.com/",
   "v": 2
  },
@@ -1217,19 +1216,19 @@
   "ats": "adp",
   "careers_url": "https://www.thorindustries.com:443/careers",
   "cid": "a4c08bd3-eedf-419a-9fb6-5d2ac8a3bafa",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "TransUnion": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.transunion.com/",
   "v": 2
  },
  "U.S. Steel": {
   "ats": "page",
   "careers_url": "https://www.ussteel.com/early-career",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.ussteel.com/early-career",
   "v": 2,
   "vendor": "own-site"
@@ -1237,13 +1236,13 @@
  "Ulta Beauty": {
   "ats": "icims",
   "careers_url": "https://careers.ulta.com/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "cdcmcareers-ulta.icims.com",
   "v": 2
  },
  "United Airlines": {
   "ats": "none",
-  "detected": "2026-12-08",
+  "detected": "2026-12-12",
   "error": "ConnectionError: HTTPSConnectionPool(host='www.united.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError(\"HTTP",
   "v": 2
  },
@@ -1254,15 +1253,16 @@
   "slug": "my-applications"
  },
  "Urschel Laboratories": {
-  "ats": "none",
-  "detected": "2026-12-08",
-  "error": "no careers page found",
+  "ats": "greenhouse",
+  "careers_url": "https://www.urschel.com/",
+  "detected": "2026-12-12",
+  "slug": "urschellaboratoriesinc",
   "v": 2
  },
  "Vail Rubber Works": {
   "ats": "page",
   "careers_url": "https://www.vailrubber.com/about-us/employment",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.vailrubber.com/about-us/employment",
   "v": 2,
   "vendor": "own-site"
@@ -1270,7 +1270,7 @@
  "Valparaiso University": {
   "ats": "page",
   "careers_url": "https://www.valpo.edu/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://jobs.silkroad.com/Valpo/Careers",
   "v": 2,
   "vendor": "silkroad"
@@ -1278,7 +1278,7 @@
  "Vera Bradley": {
   "ats": "workday",
   "careers_url": "https://verabradley.com/pages/careers",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "host": "verabradley.wd5.myworkdayjobs.com",
   "site": "vbcareers",
   "tenant": "verabradley",
@@ -1288,13 +1288,13 @@
   "ats": "phenom",
   "base": "https://jobs.wkkellogg.com/us/en",
   "careers_url": "https://jobs.wkkellogg.com/us/en",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Walgreens": {
   "ats": "page",
   "careers_url": "https://jobs.walgreens.com/en",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://jobs.walgreens.com/en",
   "v": 2,
   "vendor": "own-site"
@@ -1302,14 +1302,14 @@
  "West Monroe": {
   "ats": "greenhouse",
   "careers_url": "https://www.westmonroe.com/careers/job-search",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "slug": "westmonroe4",
   "v": 2
  },
  "Western Michigan University": {
   "ats": "page",
   "careers_url": "https://wmich.edu/career",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://wmich.edu/career",
   "v": 2,
   "vendor": "own-site"
@@ -1317,7 +1317,7 @@
  "Whirlpool Corporation": {
   "ats": "page",
   "careers_url": "https://www.whirlpoolcareers.com/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.whirlpoolcareers.com/",
   "v": 2,
   "vendor": "own-site"
@@ -1326,7 +1326,7 @@
   "ats": "adp",
   "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=82c90207-af7d-495b-b437-aa9a4c72f4e8&ccId=19000101_000001&type=JS&lang=en_US&selectedMenuKey=CareerCenter",
   "cid": "82c90207-af7d-495b-b437-aa9a4c72f4e8",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "v": 2
  },
  "Wolverine Worldwide": {
@@ -1340,14 +1340,14 @@
  },
  "Zebra Technologies": {
   "ats": "none",
-  "detected": "2026-12-08",
-  "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.zebra.com/",
+  "detected": "2026-12-12",
+  "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.zebra.com/us/en/about-zebra/careers.html",
   "v": 2
  },
  "enFocus": {
   "ats": "page",
   "careers_url": "https://www.en-focus.org/careers-form",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.en-focus.org/careers-form",
   "v": 2,
   "vendor": "own-site"
@@ -1355,7 +1355,7 @@
  "project44": {
   "ats": "page",
   "careers_url": "https://www.project44.com/company/careers/",
-  "detected": "2026-11-21",
+  "detected": "2026-12-12",
   "url": "https://www.project44.com/company/careers/",
   "v": 2,
   "vendor": "own-site"
