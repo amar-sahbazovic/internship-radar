@@ -361,7 +361,7 @@
  "EY": {
   "ats": "sf_rmk",
   "careers_url": "https://careers.ey.com/ey/search/?createNewAlert=false&q=&locationsearch&local=en_US",
-  "detected": "2026-12-12",
+  "detected": "2000-01-01",
   "origin": "https://careers.ey.com",
   "v": 2
  },
@@ -965,7 +965,7 @@
  "Peoples Bank (Munster)": {
   "ats": "page",
   "careers_url": "https://www.ibankpeoples.com/early-career",
-  "detected": "2026-12-12",
+  "detected": "2000-01-01",
   "url": "https://www.ibankpeoples.com/early-career",
   "v": 2,
   "vendor": "own-site"

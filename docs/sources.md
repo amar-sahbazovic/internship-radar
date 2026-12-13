@@ -1,8 +1,8 @@
-# Source health — Dec 11, 2026 11:11 PM ET
+# Source health — Dec 12, 2026 09:53 PM ET
 
-85 of 201 company boards returned postings this run.
+84 of 201 company boards returned postings this run.
 
-- **Simplify (Pitt CSC) list**: 5058 postings
+- **Simplify (Pitt CSC) list**: 5045 postings
 - **Adzuna**: 0 postings
 
 Companies with **0 postings and an error** need a look: open their careers page, copy the job-board
@@ -28,10 +28,10 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | chicago_and_national | Discover Financial | [workday](https://www.capitalonecareers.com/discover?utm_source=WWW_Footer&utm_medium=Footer_DFS_Landing_Page&utm_campaign=Footer_DFS_Landing_Page%20) | 0 |  |
 | chicago_and_national | Echo Global Logistics | [workday](echo.com) | 0 |  |
 | chicago_and_national | Exelon / ComEd | [jibe](https://jobs.exeloncorp.com/careers-home/) | 6 |  |
-| chicago_and_national | EY | [sf_rmk](https://careers.ey.com/ey/search/?createNewAlert=false&q=&locationsearch&local=en_US) | 31 |  |
+| chicago_and_national | EY | [sf_rmk](https://careers.ey.com/ey/search/?createNewAlert=false&q=&locationsearch&local=en_US) | 0 | ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /search/?q=intern&sortColumn=referenced |
 | chicago_and_national | Federal Reserve Bank of Chicago | [workday](https://www.chicagofed.org/) | 26 |  |
 | chicago_and_national | Grainger | none | 0 | no careers page found |
-| chicago_and_national | Grant Thornton | [oracle](https://grantthornton.com/) | 162 |  |
+| chicago_and_national | Grant Thornton | [oracle](https://grantthornton.com/) | 159 |  |
 | chicago_and_national | Groupon | none | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.groupon.com/ |
 | chicago_and_national | Grubhub | none | 0 | no careers page found |
 | chicago_and_national | Guaranteed Rate (Rate) | [workday](https://rate.wd108.myworkdayjobs.com/Guaranteed_Rate_Inc_External) | 0 |  |
@@ -93,8 +93,8 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Fort Wayne Metals | [page](https://fwmetals.com/who-we-are/careers) | 0 |  |
 | northern_indiana | Forvis Mazars | [page](https://www.forvismazars.us/careers) | 0 |  |
 | northern_indiana | Franciscan Health | [phenom](https://jobs.franciscanhealth.org/us/en) | 13 |  |
-| northern_indiana | Franklin Electric | [pinpoint](franklin-electric.com) | 93 |  |
-| northern_indiana | General Motors Fort Wayne Assembly | [workday](gm.com) | 49 |  |
+| northern_indiana | Franklin Electric | [pinpoint](franklin-electric.com) | 91 |  |
+| northern_indiana | General Motors Fort Wayne Assembly | [workday](gm.com) | 50 |  |
 | northern_indiana | Goshen College | [page](https://www.goshen.edu/undergraduate-programs/global-education/) | 1 |  |
 | northern_indiana | Goshen Health | [page](https://goshenhealth.com/about/careers/provider-opportunities) | 2 |  |
 | northern_indiana | Grace College | [page](https://www.grace.edu/academics/center-for-career-connections/) | 0 |  |
@@ -119,9 +119,9 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Lake City Bank | [adp](lakecitybank.com) | 11 |  |
 | northern_indiana | LaSalle Bristol | none | 0 | ConnectionError: HTTPSConnectionPool(host='lasallebristol.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionErro |
 | northern_indiana | LEER Group | none | 0 | no careers page found |
-| northern_indiana | Lincoln Financial | [sf_rmk](lincolnfinancial.com) | 73 |  |
+| northern_indiana | Lincoln Financial | [sf_rmk](lincolnfinancial.com) | 69 |  |
 | northern_indiana | Lippert | [jibe](lippert.com) | 4 |  |
-| northern_indiana | Lutheran Health Network | [oracle](https://jobs.chs.net/hospitals/bluffton-regional-medical-center) | 129 |  |
+| northern_indiana | Lutheran Health Network | [oracle](https://jobs.chs.net/hospitals/bluffton-regional-medical-center) | 128 |  |
 | northern_indiana | Maple Leaf Farms | [ukg](https://www.mapleleaffarms.com/pages/careers) | 21 |  |
 | northern_indiana | Martin's Super Markets | none | 0 | ConnectionError: HTTPSConnectionPool(host='www.martinsupermarkets.com', port=443): Max retries exceeded with url: / (Caused by NameResolu |
 | northern_indiana | Matrix Integration | [page](https://www.matrixintegration.com/careers/) | 0 |  |
@@ -138,7 +138,7 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Paragon Medical | none | 0 | HTTPError: 429 Client Error: Too Many Requests for url: https://www.paragonmedical.com/ |
 | northern_indiana | Parkview Health | [oracle](https://www.parkview.com/) | 82 |  |
 | northern_indiana | Patrick Industries | [sf_rmk](patrickind.com) | 9 |  |
-| northern_indiana | Peoples Bank (Munster) | [page](https://www.ibankpeoples.com/early-career) | 0 |  |
+| northern_indiana | Peoples Bank (Munster) | [page](https://www.ibankpeoples.com/early-career) | 0 | ConnectTimeout: HTTPSConnectionPool(host='www.ibankpeoples.com', port=443): Max retries exceeded with url: /early-career (Caused by ConnectT |
 | northern_indiana | Petroleum Traders | none | 0 | ConnectionError: HTTPSConnectionPool(host='www.petroleumtraders.com', port=443): Max retries exceeded with url: / (Caused by ProtocolErro |
 | northern_indiana | Pilgrim's Pride Plymouth | none | 0 | HTTPError: 403 Client Error: Forbidden for url: https://jobs.pilgrims.com/ |
 | northern_indiana | Polywood | [paylocity](https://www.polywood.com/pages/production-opportunities) | 14 |  |
@@ -162,8 +162,8 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Tecomet | [page](https://tecomet.com/careers/) | 0 |  |
 | northern_indiana | Thor Industries | [adp](https://www.thorindustries.com:443/careers) | 19 |  |
 | northern_indiana | U.S. Steel | [page](https://www.ussteel.com/early-career) | 1 |  |
-| northern_indiana | University of Notre Dame | [smartrecruiters](nd.edu) | 12 |  |
-| northern_indiana | Urschel Laboratories | [greenhouse](https://www.urschel.com/) | 23 |  |
+| northern_indiana | University of Notre Dame | [smartrecruiters](nd.edu) | 10 |  |
+| northern_indiana | Urschel Laboratories | [greenhouse](https://www.urschel.com/) | 22 |  |
 | northern_indiana | Valparaiso University | [page](https://www.valpo.edu/) | 0 |  |
 | northern_indiana | Vera Bradley | [workday](https://verabradley.com/pages/careers) | 0 |  |
 | northern_indiana | Winnebago Industries (Newmar) | [adp](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=82c90207-af7d-495b-b437-aa9a4c72f4e8&ccId=19000101_000001&type=JS&lang=en_US&selectedMenuKey=CareerCenter) | 39 |  |
