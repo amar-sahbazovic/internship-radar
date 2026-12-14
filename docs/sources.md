@@ -1,8 +1,8 @@
-# Source health — Dec 12, 2026 09:53 PM ET
+# Source health — Dec 13, 2026 09:28 PM ET
 
-84 of 201 company boards returned postings this run.
+85 of 201 company boards returned postings this run.
 
-- **Simplify (Pitt CSC) list**: 5045 postings
+- **Simplify (Pitt CSC) list**: 5039 postings
 - **Adzuna**: 0 postings
 
 Companies with **0 postings and an error** need a look: open their careers page, copy the job-board
@@ -28,7 +28,7 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | chicago_and_national | Discover Financial | [workday](https://www.capitalonecareers.com/discover?utm_source=WWW_Footer&utm_medium=Footer_DFS_Landing_Page&utm_campaign=Footer_DFS_Landing_Page%20) | 0 |  |
 | chicago_and_national | Echo Global Logistics | [workday](echo.com) | 0 |  |
 | chicago_and_national | Exelon / ComEd | [jibe](https://jobs.exeloncorp.com/careers-home/) | 6 |  |
-| chicago_and_national | EY | [sf_rmk](https://careers.ey.com/ey/search/?createNewAlert=false&q=&locationsearch&local=en_US) | 0 | ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /search/?q=intern&sortColumn=referenced |
+| chicago_and_national | EY | [sf_rmk](https://careers.ey.com/ey/search/?createNewAlert=false&q=&locationsearch&local=en_US) | 31 |  |
 | chicago_and_national | Federal Reserve Bank of Chicago | [workday](https://www.chicagofed.org/) | 26 |  |
 | chicago_and_national | Grainger | none | 0 | no careers page found |
 | chicago_and_national | Grant Thornton | [oracle](https://grantthornton.com/) | 159 |  |
@@ -94,14 +94,14 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Forvis Mazars | [page](https://www.forvismazars.us/careers) | 0 |  |
 | northern_indiana | Franciscan Health | [phenom](https://jobs.franciscanhealth.org/us/en) | 13 |  |
 | northern_indiana | Franklin Electric | [pinpoint](franklin-electric.com) | 91 |  |
-| northern_indiana | General Motors Fort Wayne Assembly | [workday](gm.com) | 50 |  |
+| northern_indiana | General Motors Fort Wayne Assembly | [workday](gm.com) | 51 |  |
 | northern_indiana | Goshen College | [page](https://www.goshen.edu/undergraduate-programs/global-education/) | 1 |  |
 | northern_indiana | Goshen Health | [page](https://goshenhealth.com/about/careers/provider-opportunities) | 2 |  |
 | northern_indiana | Grace College | [page](https://www.grace.edu/academics/center-for-career-connections/) | 0 |  |
 | northern_indiana | Grand Design RV | [page](https://www.granddesignrv.com/company/careers) | 0 |  |
 | northern_indiana | Heart City Health | [page](https://healthlincchc.org/join-the-team/employment/) | 0 |  |
 | northern_indiana | Holladay Properties | [paylocity](https://www.holladayproperties.com/about-us/careers/) | 9 |  |
-| northern_indiana | Honeywell Aerospace | [oracle](honeywell.com) | 306 |  |
+| northern_indiana | Honeywell Aerospace | [oracle](honeywell.com) | 305 |  |
 | northern_indiana | Hoosier Tire | [page](https://www.hoosiertire.com/careers) | 0 |  |
 | northern_indiana | Horizon Bank | [page](https://www.horizonbank.com/about/careers) | 0 |  |
 | northern_indiana | Howmet Aerospace LaPorte | none | 0 | no careers page found |
@@ -138,7 +138,7 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Paragon Medical | none | 0 | HTTPError: 429 Client Error: Too Many Requests for url: https://www.paragonmedical.com/ |
 | northern_indiana | Parkview Health | [oracle](https://www.parkview.com/) | 82 |  |
 | northern_indiana | Patrick Industries | [sf_rmk](patrickind.com) | 9 |  |
-| northern_indiana | Peoples Bank (Munster) | [page](https://www.ibankpeoples.com/early-career) | 0 | ConnectTimeout: HTTPSConnectionPool(host='www.ibankpeoples.com', port=443): Max retries exceeded with url: /early-career (Caused by ConnectT |
+| northern_indiana | Peoples Bank (Munster) | [page](https://www.ibankpeoples.com/early-career) | 0 |  |
 | northern_indiana | Petroleum Traders | none | 0 | ConnectionError: HTTPSConnectionPool(host='www.petroleumtraders.com', port=443): Max retries exceeded with url: / (Caused by ProtocolErro |
 | northern_indiana | Pilgrim's Pride Plymouth | none | 0 | HTTPError: 403 Client Error: Forbidden for url: https://jobs.pilgrims.com/ |
 | northern_indiana | Polywood | [paylocity](https://www.polywood.com/pages/production-opportunities) | 14 |  |
@@ -203,7 +203,7 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | southwest_michigan | Rehmann | [workday](https://www.rehmann.com/careers/) | 0 |  |
 | southwest_michigan | Southwestern Michigan College | [page](https://swmich.edu/academics/university-partnerships-and-transfer-opportunities/) | 0 |  |
 | southwest_michigan | SpartanNash | [page](https://careers.cswg.com/) | 0 |  |
-| southwest_michigan | Steelcase | [smartrecruiters](https://www.steelcase.com/about/steelcase/careers/) | 12 |  |
+| southwest_michigan | Steelcase | [smartrecruiters](https://www.steelcase.com/about/steelcase/careers/) | 11 |  |
 | southwest_michigan | Stryker | [workday](stryker.com) | 22 |  |
 | southwest_michigan | Vail Rubber Works | [page](https://www.vailrubber.com/about-us/employment) | 0 |  |
 | southwest_michigan | Western Michigan University | [page](https://wmich.edu/career) | 1 |  |
