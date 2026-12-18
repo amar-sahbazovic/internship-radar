@@ -75,9 +75,9 @@
  },
  "Aon": {
   "ats": "page",
-  "careers_url": "https://jobs.aon.com/",
-  "detected": "2000-01-01",
-  "url": "https://jobs.aon.com/",
+  "careers_url": "https://www.aon.com/en/about/careers",
+  "detected": "2026-12-18",
+  "url": "https://www.aon.com/en/about/careers",
   "v": 2,
   "vendor": "own-site"
  },
@@ -88,12 +88,10 @@
   "v": 2
  },
  "Arthur J. Gallagher": {
-  "ats": "page",
-  "careers_url": "https://jobs.ajg.com/ajg-home",
-  "detected": "2000-01-01",
-  "url": "https://jobs.ajg.com/ajg-home",
-  "v": 2,
-  "vendor": "own-site"
+  "ats": "none",
+  "detected": "2026-12-18",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.ajg.com', port=443): Max retries exceeded with url: /ajg-home/ (Caused by ConnectTimeoutE",
+  "v": 2
  },
  "Ash Brokerage": {
   "ats": "workday",
@@ -358,8 +356,8 @@
  },
  "EY": {
   "ats": "sf_rmk",
-  "careers_url": "https://careers.ey.com/ey/search/?createNewAlert=false&q=&locationsearch&local=en_US",
-  "detected": "2000-01-01",
+  "careers_url": "https://careers.ey.com/search/?q=&q2=&alertId=&locationsearch=&title=&location=US",
+  "detected": "2026-12-18",
   "origin": "https://careers.ey.com",
   "v": 2
  },
@@ -404,11 +402,12 @@
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://everwisecu.com/"
  },
  "Exelon / ComEd": {
-  "ats": "jibe",
-  "careers_url": "https://jobs.exeloncorp.com/careers-home/",
-  "detected": "2000-01-01",
-  "origin": "https://jobs.exeloncorp.com",
-  "v": 2
+  "ats": "page",
+  "careers_url": "https://www.exeloncorp.com/community/powering-opportunity",
+  "detected": "2026-12-18",
+  "url": "https://www.exeloncorp.com/community/powering-opportunity",
+  "v": 2,
+  "vendor": "own-site"
  },
  "Family Express": {
   "ats": "none",
@@ -830,7 +829,7 @@
  },
  "Michigan Medicine (Ann Arbor)": {
   "ats": "none",
-  "detected": "2026-12-14",
+  "detected": "2026-12-18",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.uofmhealth.org/",
   "v": 2
  },
@@ -960,7 +959,7 @@
  "Peoples Bank (Munster)": {
   "ats": "page",
   "careers_url": "https://www.ibankpeoples.com/early-career",
-  "detected": "2000-01-01",
+  "detected": "2026-12-18",
   "url": "https://www.ibankpeoples.com/early-career",
   "v": 2,
   "vendor": "own-site"
@@ -1002,11 +1001,12 @@
   "v": 2
  },
  "Post Consumer Brands": {
-  "ats": "icims",
-  "careers_url": "https://jobs.postholdings.com/postconsumerbrands-home",
-  "detected": "2000-01-01",
-  "host": "postconsumerbrandscasljobs-postholdings.icims.com",
-  "v": 2
+  "ats": "page",
+  "careers_url": "https://www.postconsumerbrands.com/internships/",
+  "detected": "2026-12-18",
+  "url": "https://www.postconsumerbrands.com/internships/",
+  "v": 2,
+  "vendor": "own-site"
  },
  "Press Ganey": {
   "ats": "phenom",
@@ -1229,10 +1229,9 @@
   "vendor": "own-site"
  },
  "Ulta Beauty": {
-  "ats": "icims",
-  "careers_url": "https://careers.ulta.com/careers/",
-  "detected": "2000-01-01",
-  "host": "cdcmcareers-ulta.icims.com",
+  "ats": "none",
+  "detected": "2026-12-18",
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ulta.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeo",
   "v": 2
  },
  "United Airlines": {
