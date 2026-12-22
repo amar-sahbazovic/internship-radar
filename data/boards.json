@@ -88,10 +88,12 @@
   "v": 2
  },
  "Arthur J. Gallagher": {
-  "ats": "none",
-  "detected": "2026-12-18",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.ajg.com', port=443): Max retries exceeded with url: /ajg-home/ (Caused by ConnectTimeoutE",
-  "v": 2
+  "ats": "page",
+  "careers_url": "https://ajg.ssogen.com/jobs/",
+  "detected": "2026-12-22",
+  "url": "https://ajg.ssogen.com/jobs/",
+  "v": 2,
+  "vendor": "own-site"
  },
  "Ash Brokerage": {
   "ats": "workday",
@@ -829,7 +831,7 @@
  },
  "Michigan Medicine (Ann Arbor)": {
   "ats": "none",
-  "detected": "2026-12-18",
+  "detected": "2026-12-22",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.uofmhealth.org/",
   "v": 2
  },
@@ -1162,11 +1164,12 @@
   "v": 2
  },
  "Steel Dynamics": {
-  "ats": "icims",
+  "ats": "page",
   "careers_url": "https://www.steeldynamics.com/careersnew/",
-  "detected": "2000-01-01",
-  "host": "careers-steeldynamics.icims.com",
-  "v": 2
+  "detected": "2026-12-22",
+  "url": "https://www.steeldynamics.com/careersnew/",
+  "v": 2,
+  "vendor": "own-site"
  },
  "Steel Warehouse": {
   "ats": "paylocity",
@@ -1231,10 +1234,12 @@
   "vendor": "own-site"
  },
  "Ulta Beauty": {
-  "ats": "none",
-  "detected": "2026-12-18",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ulta.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeo",
-  "v": 2
+  "ats": "page",
+  "careers_url": "https://careers.ulta.com/careers/",
+  "detected": "2026-12-22",
+  "url": "https://careers.ulta.com/careers/",
+  "v": 2,
+  "vendor": "own-site"
  },
  "United Airlines": {
   "ats": "none",
