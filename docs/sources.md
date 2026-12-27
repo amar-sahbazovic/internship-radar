@@ -1,8 +1,8 @@
-# Source health — Dec 26, 2026 11:51 AM ET
+# Source health — Dec 27, 2026 12:22 PM ET
 
-88 of 201 company boards returned postings this run.
+87 of 201 company boards returned postings this run.
 
-- **Simplify (Pitt CSC) list**: 5676 postings
+- **Simplify (Pitt CSC) list**: 5724 postings
 - **Adzuna**: 0 postings
 
 Companies with **0 postings and an error** need a look: open their careers page, copy the job-board
@@ -59,7 +59,7 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | chicago_and_national | United Airlines | none | 0 | ConnectionError: HTTPSConnectionPool(host='www.united.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError("HTTP |
 | chicago_and_national | Walgreens | [page](https://jobs.walgreens.com/en) | 0 |  |
 | chicago_and_national | West Monroe | [greenhouse](https://www.westmonroe.com/careers/job-search) | 76 |  |
-| chicago_and_national | Zebra Technologies | [workday](https://www.zebra.com/us/en/about-zebra/careers.html) | 2 |  |
+| chicago_and_national | Zebra Technologies | [workday](https://www.zebra.com/us/en/about-zebra/careers.html) | 1 |  |
 | northern_indiana | 1st Source Bank | [ukg](1stsource.com) | 84 |  |
 | northern_indiana | 3Rivers Federal Credit Union | [page](https://3riversfcu.org/about/careers) | 0 |  |
 | northern_indiana | AM General | [ukg](https://www.amgeneral.com/careers/find-jobs/) | 29 |  |
@@ -94,9 +94,9 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Forvis Mazars | [page](https://www.forvismazars.us/careers) | 0 |  |
 | northern_indiana | Franciscan Health | [phenom](https://jobs.franciscanhealth.org/us/en) | 12 |  |
 | northern_indiana | Franklin Electric | [pinpoint](franklin-electric.com) | 96 |  |
-| northern_indiana | General Motors Fort Wayne Assembly | [workday](gm.com) | 53 |  |
+| northern_indiana | General Motors Fort Wayne Assembly | [workday](gm.com) | 52 |  |
 | northern_indiana | Goshen College | [page](https://www.goshen.edu/undergraduate-programs/global-education/) | 1 |  |
-| northern_indiana | Goshen Health | [page](https://goshenhealth.com/about/careers/provider-opportunities) | 2 |  |
+| northern_indiana | Goshen Health | [page](https://goshenhealth.com/about/careers/provider-opportunities) | 0 |  |
 | northern_indiana | Grace College | [page](https://www.grace.edu/academics/center-for-career-connections/) | 0 |  |
 | northern_indiana | Grand Design RV | [page](https://www.granddesignrv.com/company/careers) | 0 |  |
 | northern_indiana | Heart City Health | [page](https://healthlincchc.org/join-the-team/employment/) | 0 |  |
@@ -121,7 +121,7 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | LEER Group | none | 0 | no careers page found |
 | northern_indiana | Lincoln Financial | [sf_rmk](lincolnfinancial.com) | 69 |  |
 | northern_indiana | Lippert | [jibe](lippert.com) | 0 | ConnectTimeout: HTTPSConnectionPool(host='careers.lippert.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&l |
-| northern_indiana | Lutheran Health Network | [oracle](https://jobs.chs.net/hospitals/bluffton-regional-medical-center) | 142 |  |
+| northern_indiana | Lutheran Health Network | [oracle](https://jobs.chs.net/hospitals/bluffton-regional-medical-center) | 143 |  |
 | northern_indiana | Maple Leaf Farms | [ukg](https://www.mapleleaffarms.com/pages/careers) | 20 |  |
 | northern_indiana | Martin's Super Markets | none | 0 | ConnectionError: HTTPSConnectionPool(host='www.martinsupermarkets.com', port=443): Max retries exceeded with url: / (Caused by NameResolu |
 | northern_indiana | Matrix Integration | [page](https://www.matrixintegration.com/careers/) | 0 |  |
@@ -146,7 +146,7 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Purdue Fort Wayne | [sf_rmk](https://careers.purdue.edu/FW) | 0 |  |
 | northern_indiana | Pyromation | none | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.pyromation.com/ |
 | northern_indiana | Rieth-Riley Construction | [page](https://rieth-riley.com/careers/) | 2 |  |
-| northern_indiana | RTX Raytheon Fort Wayne | [phenom](https://careers.rtx.com/global/en) | 100 |  |
+| northern_indiana | RTX Raytheon Fort Wayne | [phenom](https://careers.rtx.com/global/en) | 98 |  |
 | northern_indiana | Ruoff Mortgage | [paylocity](https://ruoff.com/careers) | 3 |  |
 | northern_indiana | Saint Joseph Health System | [workday](https://jobs.trinity-health.org/sjhs/c/nursing-jobs) | 26 |  |
 | northern_indiana | Shyft Group | [page](https://theshyftgroup.com/careers/) | 0 |  |
@@ -166,7 +166,7 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Urschel Laboratories | [greenhouse](https://www.urschel.com/) | 20 |  |
 | northern_indiana | Valparaiso University | [page](https://www.valpo.edu/) | 0 |  |
 | northern_indiana | Vera Bradley | [workday](https://verabradley.com/pages/careers) | 0 |  |
-| northern_indiana | Winnebago Industries (Newmar) | [adp](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=82c90207-af7d-495b-b437-aa9a4c72f4e8&ccId=19000101_000001&type=JS&lang=en_US&selectedMenuKey=CareerCenter) | 37 |  |
+| northern_indiana | Winnebago Industries (Newmar) | [adp](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=82c90207-af7d-495b-b437-aa9a4c72f4e8&ccId=19000101_000001&type=JS&lang=en_US&selectedMenuKey=CareerCenter) | 36 |  |
 | northern_indiana | Zimmer Biomet | [phenom](zimmerbiomet.com) | 20 |  |
 | southwest_michigan | Acrisure | [phenom](https://careers.acrisure.com/us/en) | 0 |  |
 | southwest_michigan | Advia Credit Union | [page](https://www.adviacu.org/about/company-profile/careers) | 0 |  |
