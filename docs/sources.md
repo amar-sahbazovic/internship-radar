@@ -1,8 +1,8 @@
-# Source health — Dec 29, 2026 01:49 PM ET
+# Source health — Dec 30, 2026 01:26 PM ET
 
-87 of 201 company boards returned postings this run.
+88 of 201 company boards returned postings this run.
 
-- **Simplify (Pitt CSC) list**: 5821 postings
+- **Simplify (Pitt CSC) list**: 5823 postings
 - **Adzuna**: 0 postings
 
 Companies with **0 postings and an error** need a look: open their careers page, copy the job-board
@@ -12,7 +12,7 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 |---|---|---|---:|---|
 | chicago_and_national | Abbott | none | 0 | no careers page found |
 | chicago_and_national | AbbVie | none | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.abbvie.com/ |
-| chicago_and_national | Accenture | [workday](accenture.com) | 66 |  |
+| chicago_and_national | Accenture | [workday](accenture.com) | 64 |  |
 | chicago_and_national | Allstate | [workday](allstate.com) | 0 |  |
 | chicago_and_national | Aon | [page](https://www.aon.com/en/about/careers) | 0 |  |
 | chicago_and_national | Arthur J. Gallagher | [page](https://ajg.ssogen.com/jobs/) | 0 |  |
@@ -35,7 +35,7 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | chicago_and_national | Groupon | none | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.groupon.com/ |
 | chicago_and_national | Grubhub | none | 0 | no careers page found |
 | chicago_and_national | Guaranteed Rate (Rate) | [workday](https://rate.wd108.myworkdayjobs.com/Guaranteed_Rate_Inc_External) | 0 |  |
-| chicago_and_national | Hub International | [phenom](https://careers.hubinternational.com/us/en) | 66 |  |
+| chicago_and_national | Hub International | [phenom](https://careers.hubinternational.com/us/en) | 68 |  |
 | chicago_and_national | Hyatt | none | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.hyatt.com/ |
 | chicago_and_national | Kemper | [workday](https://careers.kemper.com/) | 5 |  |
 | chicago_and_national | KPMG | [page](https://kpmg.com/xx/en/careers/job-search.html) | 0 |  |
@@ -62,7 +62,7 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | chicago_and_national | Zebra Technologies | [workday](https://www.zebra.com/us/en/about-zebra/careers.html) | 1 |  |
 | northern_indiana | 1st Source Bank | [ukg](1stsource.com) | 86 |  |
 | northern_indiana | 3Rivers Federal Credit Union | [page](https://3riversfcu.org/about/careers) | 0 |  |
-| northern_indiana | AM General | [ukg](https://www.amgeneral.com/careers/find-jobs/) | 29 |  |
+| northern_indiana | AM General | [ukg](https://www.amgeneral.com/careers/find-jobs/) | 28 |  |
 | northern_indiana | Ash Brokerage | [workday](https://www.ashbrokerage.com/) | 0 |  |
 | northern_indiana | Aunalytics | [page](aunalytics.com) | 0 |  |
 | northern_indiana | BAE Systems Fort Wayne | none | 0 | no careers page found |
@@ -79,7 +79,7 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Crossroads Bank | none | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.crossroadsbank.com/ |
 | northern_indiana | Crowe LLP | [phenom](crowe.com) | 33 |  |
 | northern_indiana | Dana Incorporated | [successfactors](https://jobs.dana.com/) | 0 |  |
-| northern_indiana | DePuy Synthes (J&J) | [workday](https://www.careers.jnj.com/en/jobs/?search=intern&location=Warsaw) | 0 |  |
+| northern_indiana | DePuy Synthes (J&J) | [workday](https://www.careers.jnj.com/en/jobs/?search=intern&location=Warsaw) | 1 |  |
 | northern_indiana | Dexter Group | [page](https://www.dextergroup.com/careers/?category=&positionType=&location=&zipcode=&radius=20&keyword=cdl) | 0 |  |
 | northern_indiana | Do it Best | [page](https://www.doitbestcareers.com/) | 2 |  |
 | northern_indiana | Elkhart Brass | none | 0 | HTTPError: 520 Server Error: <none> for url: https://www.elkhartbrass.com/ |
@@ -89,11 +89,11 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Everwise Credit Union | [workday](everwisecu.com) | 0 |  |
 | northern_indiana | Family Express | none | 0 | SSLError: HTTPSConnectionPool(host='www.familyexpress.net', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLErr |
 | northern_indiana | First Federal Savings Bank (Huntington) | none | 0 | ConnectTimeout: HTTPSConnectionPool(host='www.firstfedhuntington.com', port=443): Max retries exceeded with url: / (Caused by ConnectTim |
-| northern_indiana | Forest River | [page](forestriverinc.com) | 0 | HTTPError: 403 Client Error: Forbidden for url: http://forestriverinc.applicantstack.com/x/openings |
+| northern_indiana | Forest River | [page](forestriverinc.com) | 0 |  |
 | northern_indiana | Fort Wayne Metals | [page](https://fwmetals.com/who-we-are/careers) | 0 |  |
 | northern_indiana | Forvis Mazars | [page](https://www.forvismazars.us/careers) | 0 |  |
 | northern_indiana | Franciscan Health | [phenom](https://jobs.franciscanhealth.org/us/en) | 12 |  |
-| northern_indiana | Franklin Electric | [pinpoint](franklin-electric.com) | 96 |  |
+| northern_indiana | Franklin Electric | [pinpoint](franklin-electric.com) | 95 |  |
 | northern_indiana | General Motors Fort Wayne Assembly | [workday](gm.com) | 52 |  |
 | northern_indiana | Goshen College | [page](https://www.goshen.edu/undergraduate-programs/global-education/) | 1 |  |
 | northern_indiana | Goshen Health | [page](https://goshenhealth.com/about/careers/provider-opportunities) | 2 |  |
@@ -112,16 +112,16 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Ivy Tech Community College | [page](https://www.ivytech.edu/programs/signature-opportunities-for-students/) | 0 |  |
 | northern_indiana | Jayco | [adp](https://www.jaycofamily.com/careers/) | 5 |  |
 | northern_indiana | Kem Krest | none | 0 | no careers page found |
-| northern_indiana | Keystone RV | [page](https://www.keystonerv.com/careers) | 0 | HTTPError: 403 Client Error: Forbidden for url: https://keystonerv.applicantstack.com/x/openings |
+| northern_indiana | Keystone RV | [page](https://www.keystonerv.com/careers) | 0 |  |
 | northern_indiana | Kosciusko Community Hospital (Lutheran) | none | 0 | ConnectionError: HTTPSConnectionPool(host='www.kch.com', port=443): Max retries exceeded with url: / (Caused by ProtocolError('Connection |
 | northern_indiana | Kruggel Lawton CPAs | none | 0 | SSLError: HTTPSConnectionPool(host='www.kruggellawton.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCer |
 | northern_indiana | L3Harris Fort Wayne | [page](https://careers.l3harris.com/en) | 3 |  |
 | northern_indiana | Lake City Bank | [adp](lakecitybank.com) | 5 |  |
 | northern_indiana | LaSalle Bristol | none | 0 | ConnectionError: HTTPSConnectionPool(host='lasallebristol.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionErro |
 | northern_indiana | LEER Group | none | 0 | no careers page found |
-| northern_indiana | Lincoln Financial | [sf_rmk](lincolnfinancial.com) | 69 |  |
+| northern_indiana | Lincoln Financial | [sf_rmk](lincolnfinancial.com) | 71 |  |
 | northern_indiana | Lippert | [jibe](lippert.com) | 0 | ConnectTimeout: HTTPSConnectionPool(host='careers.lippert.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&l |
-| northern_indiana | Lutheran Health Network | [oracle](https://jobs.chs.net/hospitals/bluffton-regional-medical-center) | 145 |  |
+| northern_indiana | Lutheran Health Network | [oracle](https://jobs.chs.net/hospitals/bluffton-regional-medical-center) | 147 |  |
 | northern_indiana | Maple Leaf Farms | [ukg](https://www.mapleleaffarms.com/pages/careers) | 19 |  |
 | northern_indiana | Martin's Super Markets | none | 0 | ConnectionError: HTTPSConnectionPool(host='www.martinsupermarkets.com', port=443): Max retries exceeded with url: / (Caused by NameResolu |
 | northern_indiana | Matrix Integration | [page](https://www.matrixintegration.com/careers/) | 0 |  |
@@ -136,24 +136,24 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | northern_indiana | Orchid Orthopedic Solutions | [workday](https://www.orchid-ortho.com/Contact/Careers) | 0 |  |
 | northern_indiana | OrthoPediatrics | [adp](https://www.orthopediatrics.com/about-us/careers/?lang=de) | 4 |  |
 | northern_indiana | Paragon Medical | none | 0 | HTTPError: 429 Client Error: Too Many Requests for url: https://www.paragonmedical.com/ |
-| northern_indiana | Parkview Health | [oracle](https://www.parkview.com/) | 112 |  |
+| northern_indiana | Parkview Health | [oracle](https://www.parkview.com/) | 111 |  |
 | northern_indiana | Patrick Industries | [sf_rmk](patrickind.com) | 9 |  |
 | northern_indiana | Peoples Bank (Munster) | [workday](https://www.ibankpeoples.com/resources/careers) | 16 |  |
 | northern_indiana | Petroleum Traders | none | 0 | ConnectionError: HTTPSConnectionPool(host='www.petroleumtraders.com', port=443): Max retries exceeded with url: / (Caused by ProtocolErro |
 | northern_indiana | Pilgrim's Pride Plymouth | none | 0 | HTTPError: 403 Client Error: Forbidden for url: https://jobs.pilgrims.com/ |
-| northern_indiana | Polywood | [paylocity](https://www.polywood.com/pages/production-opportunities) | 11 |  |
+| northern_indiana | Polywood | [paylocity](https://www.polywood.com/pages/production-opportunities) | 12 |  |
 | northern_indiana | Press Ganey | [phenom](https://www.qualtrics.com/careers/us/en?utm_source=PGF&utm_medium=website&utm_content=pressganey_careers) | 8 |  |
 | northern_indiana | Purdue Fort Wayne | [sf_rmk](https://careers.purdue.edu/FW) | 0 |  |
 | northern_indiana | Pyromation | none | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.pyromation.com/ |
 | northern_indiana | Rieth-Riley Construction | [page](https://rieth-riley.com/careers/) | 2 |  |
-| northern_indiana | RTX Raytheon Fort Wayne | [phenom](https://careers.rtx.com/global/en) | 97 |  |
+| northern_indiana | RTX Raytheon Fort Wayne | [phenom](https://careers.rtx.com/global/en) | 98 |  |
 | northern_indiana | Ruoff Mortgage | [paylocity](https://ruoff.com/careers) | 3 |  |
-| northern_indiana | Saint Joseph Health System | [workday](https://jobs.trinity-health.org/sjhs/c/nursing-jobs) | 26 |  |
+| northern_indiana | Saint Joseph Health System | [workday](https://jobs.trinity-health.org/sjhs/c/nursing-jobs) | 25 |  |
 | northern_indiana | Shyft Group | [page](https://theshyftgroup.com/careers/) | 0 |  |
 | northern_indiana | Sinclair Broadcast (WSBT) | [oracle](https://wsbt.com/) | 85 |  |
 | northern_indiana | South Bend Community School Corp | none | 0 | ConnectTimeout: HTTPSConnectionPool(host='www.sbcsc.k12.in.us', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr |
 | northern_indiana | St. Joseph County Government | none | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.sjcindiana.gov/ |
-| northern_indiana | STAR Financial Bank | [ukg](https://www.starfinancial.com/careers) | 12 |  |
+| northern_indiana | STAR Financial Bank | [ukg](https://www.starfinancial.com/careers) | 9 |  |
 | northern_indiana | Steel Dynamics | [page](https://www.steeldynamics.com/careersnew/) | 2 |  |
 | northern_indiana | Steel Warehouse | [paylocity](https://www.steelwarehouse.com/about/careers/) | 7 |  |
 | northern_indiana | Supreme Corporation | none | 0 | ConnectTimeout: HTTPSConnectionPool(host='www.supremecorp.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr |
@@ -189,7 +189,7 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | southwest_michigan | Kalsec | [ukg](https://www.kalsec.com/about-kalsec/careers) | 16 |  |
 | southwest_michigan | Kellanova | none | 0 | HTTPError: 405 Client Error: Method Not Allowed for url: https://www.kellanova.com/ |
 | southwest_michigan | Lake Michigan Credit Union | [workday](https://www.lmcu.org/about/careers/) | 0 |  |
-| southwest_michigan | LECO Corporation | [adp](https://www.leco.com/careers/) | 26 |  |
+| southwest_michigan | LECO Corporation | [adp](https://www.leco.com/careers/) | 25 |  |
 | southwest_michigan | Meijer | none | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.meijer.com/ |
 | southwest_michigan | Michigan Medicine (Ann Arbor) | none | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.uofmhealth.org/ |
 | southwest_michigan | MillerKnoll | [workday](millerknoll.com) | 26 |  |
@@ -198,13 +198,13 @@ URL into `careers:` in `config/companies.yaml` (or pin `ats:` + its params), and
 | southwest_michigan | Parker Hannifin Kalamazoo | none | 0 | HTTPError: 403 Client Error: Forbidden for url: https://www.parker.com/ |
 | southwest_michigan | Perrigo | [successfactors](https://careers.perrigo.com/) | 0 |  |
 | southwest_michigan | Pfizer Kalamazoo | [workday](pfizer.com) | 0 |  |
-| southwest_michigan | Plante Moran | [workday](https://careers.plantemoran.com/jobs?keyword=intern) | 21 |  |
+| southwest_michigan | Plante Moran | [workday](https://careers.plantemoran.com/jobs?keyword=intern) | 20 |  |
 | southwest_michigan | Post Consumer Brands | [page](https://www.postconsumerbrands.com/internships/) | 4 |  |
 | southwest_michigan | Rehmann | [workday](https://www.rehmann.com/careers/) | 12 |  |
 | southwest_michigan | Southwestern Michigan College | [page](https://swmich.edu/academics/university-partnerships-and-transfer-opportunities/) | 0 |  |
 | southwest_michigan | SpartanNash | [page](https://careers.cswg.com/) | 0 |  |
 | southwest_michigan | Steelcase | [smartrecruiters](https://www.steelcase.com/about/steelcase/careers/) | 15 |  |
-| southwest_michigan | Stryker | [workday](stryker.com) | 16 |  |
+| southwest_michigan | Stryker | [workday](stryker.com) | 15 |  |
 | southwest_michigan | Vail Rubber Works | [page](https://www.vailrubber.com/about-us/employment) | 0 |  |
 | southwest_michigan | Western Michigan University | [page](https://wmich.edu/career) | 1 |  |
 | southwest_michigan | Whirlpool Corporation | [page](https://www.whirlpoolcareers.com/) | 0 |  |
